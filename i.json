@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1",
+    "title": "я",
+    "code": "111",
+    "description": "Образовательная программа: Дизайн",
+    "name": "Любопытова Александра Кирилловна",
+    "href": "https://hsedesign.com/",
+    "email": "aklyubopytova@edu.hse.ru",
+    "img": "./news_img/im.png",
+    "href2": "https://github.com/aliubopytova-dev/rzhd",
+    "href3": "https://aliubopytova-dev.github.io/strangereal-news/"
+  },
+  {
+    "id": "2",
+    "title": "Руководитель образовательной программы",
+    "code": "222",
+    "description": "Образовательная программа: Дизайн",
+    "name": "Арсений Мещеряков",
+    "href": "https://www.hse.ru/org/persons/67945971/",
+    "email": "+7(495) 772-9590",
+    "img": "./news_img/Mesheryakov.png"
+  },
+  {
+    "id": "3",
+    "title": "Менеджер",
+    "code": "333",
+    "description": "Образовательная программа: Дизайн",
+    "name": "Менеджера не нашла"
+  }
+]
