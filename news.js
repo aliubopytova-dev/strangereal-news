@@ -5,12 +5,14 @@ fetch("./news.json")
     console.log(data.map(abc => abc.title + abc.name))
     console.log(data.map(abc => abc.title + abc.name).join())
     console.log(data.map(abc => abc.title + abc.name).join(""))
-    document.querySelector("#node_for_insert2").innerHTML = data
+    document.querySelector("#node_for_insert").innerHTML = data
       .map(product => `
-        <li style="width: 300px" class="part">
-          <a href="${product.href}"width: 300px" class="img" src="${product.img}"></a>
-          <div class="part-title">${product.part-title}
-          <p class="part-text">${product.part-text}</p>
+        <li style="width: 800px" class="part">
+        <div class="part-title">
+          <p>${product.title}</p>
+          <p>${product.description}</p>
+          <a href="${product.href}" target="_blank"><img style="width: 60px" class="img" src="${product.img}"></a>
+        </div>
       </li>
       `)
     .join("");
