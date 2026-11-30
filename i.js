@@ -1,4 +1,4 @@
-fetch("./i.json")
+fetch("./news.json")
   .then(response => response.json())
   .then(data => {
     console.log(data)
