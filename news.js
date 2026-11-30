@@ -5,7 +5,7 @@ fetch("./news.json")
     console.log(data.map(abc => abc.title + abc.name))
     console.log(data.map(abc => abc.title + abc.name).join())
     console.log(data.map(abc => abc.title + abc.name).join(""))
-    document.querySelector("#news").innerHTML = data
+    document.querySelector("#node_for_insert").innerHTML = data
       .map(news => `
       <li style="width: 300px" class="part">
         <a href="${news.href}"width: 300px" class="img" src="${news.img}"></a>
