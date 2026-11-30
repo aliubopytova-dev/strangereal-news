@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "href": "./1.html",
+    "code": "111",
+    "img": "./news_img/war.PNG",
+    "part-title": "ФЦУ и Сотоа подписали мирный договор",
+    "part-text": "8 февраля 2030"
+  },
+  {
+    "id": "2",
+    "href": "./2.html",
+    "code": "222",
+    "img": "./news_img/iun.PNG",
+    "part-title": "IUN оффциально объявила о своём реформировании",
+    "part-text": "5 сентября 2030"
+  },
+  {
+    "id": "3",
+    "href": "./3.html",
+    "code": "333",
+    "img": "./news_img/nightmare.PNG",
+    "part-title": "Технологии Enso Order перешли General Resource",
+    "part-text": "31 августа 2030"
+  },
+  {
+    "id": "4",
+    "href": "./4.html",
+    "code": "444",
+    "img": "./news_img/electrosphere.PNG",
+    "part-title": "Учёным удалось загрузить сознание в компьютер",
+    "part-text": "10 мая 2030"
+  },
+  {
+    "id": "5",
+    "href": "./5.html",
+    "code": "555",
+    "img": "./news_img/isev.PNG",
+    "part-title": "Восстановление Маяка может занять 5 лет",
+    "part-text": "4 февраля 2030"
+  },
+  {
+    "id": "6",
+    "href": "./6.html",
+    "code": "666",
+    "img": "./news_img/megafloat.PNG",
+    "part-title": "Сотоа заявила о строительстве нового Мегафлота",
+    "part-text": "31 мая 2030"
+  },
+  {
+    "id": "7",
+    "href": "./7.html",
+    "code": "777",
+    "img": "./news_img/grd.PNG",
+    "part-title": "Бретт Томпсон намерен снять фильм о Грендел",
+    "part-text": "2 октября 2030"
+  },
+  {
+    "id": "8",
+    "href": "./8.html",
+    "code": "888",
+    "img": "./news_img/magic.PNG",
+    "part-title": "Группа Red magic выпустила свой первый альбом",
+    "part-text": "10 марта 2030"
+  }
+]
