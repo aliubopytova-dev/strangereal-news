@@ -6,7 +6,7 @@ fetch("./news.json")
     console.log(data.map(abc => abc.title + abc.name).join())
     console.log(data.map(abc => abc.title + abc.name).join(""))
     document.querySelector("#news").innerHTML = data
-      .map(product => `
+      .map(news => `
       <li style="width: 300px" class="part">
         <a href="${news.href}"width: 300px" class="img" src="${news.img}"></a>
         <div class="part-title">${news.part-title}</div>
