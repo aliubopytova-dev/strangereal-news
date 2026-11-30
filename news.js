@@ -6,11 +6,11 @@ fetch("./news.json")
     console.log(data.map(abc => abc.title + abc.name).join())
     console.log(data.map(abc => abc.title + abc.name).join(""))
     document.querySelector("#node_for_insert").innerHTML = data
-      .map(news => `
+      .map(product => `
       <li style="width: 300px" class="part">
-        <a href="${news.href}"width: 300px" class="img" src="${news.img}"></a>
-        <div class="part-title">${news.part-title}</div>
-        <p class="part-text">${news.part-text}</p>
+        <a href="${product.href}"width: 300px" class="img" src="${product.img}"></a>
+        <div class="part-title">${product.part-title}</div>
+        <p class="part-text">${product.part-text}</p>
       </li>
       `)
     .join("");
