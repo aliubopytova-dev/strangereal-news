@@ -2,9 +2,9 @@ fetch("./news.json")
   .then(response => response.json())
   .then(data => {
     console.log(data)
-    console.log(data.map(abc => abc.title + abc.name))
-    console.log(data.map(abc => abc.title + abc.name).join())
-    console.log(data.map(abc => abc.title + abc.name).join(""))
+    console.log(data.map(abc => abc.title + abc.description))
+    console.log(data.map(abc => abc.title + abc.description).join())
+    console.log(data.map(abc => abc.title + abc.description).join(""))
     document.querySelector("#node_for_insert").innerHTML = data
       .map(product => `
         <li style="width: 300px" class="part">
